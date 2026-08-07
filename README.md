@@ -1,4 +1,4 @@
-# kyatirobo
+# kyatirobo 開発用
 極座標アームをBluetooth接続したProConで制御
 
 使うマイコンはESP32
